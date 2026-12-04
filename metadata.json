@@ -1,0 +1,8 @@
+{
+  "name": "Google AI Voice Studio - Grok xAI Edition",
+  "description": "An intuitive, multi-featured AI Voice & Background Music Studio providing 1,200+ realistic voice profiles across ages and genders, granular pitch shifting, ambient background music tracks, and direct voice cloning.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
